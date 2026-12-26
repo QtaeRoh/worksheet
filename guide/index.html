@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>올인원 생기부 워크시트 사용법 | 올인원에듀</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="올인원 생기부 워크시트, 2분이면 사용법을 다 볼 수 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="올인원 생기부 워크시트 사용법 (2분)">
+<meta property="og:description" content="링크 열기부터 세특 예시 판단, 한 장 요약까지 영상으로 안내합니다.">
+<meta property="og:image" content="https://worksheet.allinoneedu.net/v/og_guide.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://worksheet.allinoneedu.net/guide/">
+<link rel="icon" href="../v/logo_mark.png">
+<link rel="stylesheet" href="../v/site.css">
+</head><body>
+<div class="wrap">
+ <header><img src="../v/logo_h.png" alt="올인원에듀"><a class="sm" href="../">소개 영상</a></header>
+ <p class="k">사용법 안내</p>
+ <h1>올인원 생기부 워크시트<br>사용법</h1>
+ <p class="lead">처음 받으셨다면 이 영상 하나로 충분합니다.</p>
+ <div class="vid"><video src="../v/guide.mp4" poster="../v/guide.jpg" controls playsinline preload="metadata"></video></div>
+ <p class="len">소리를 켜고 보세요 · 2분 4초</p>
+
+ <h2>순서 한눈에 보기</h2>
+ <ol class="steps">
+  <li><b>링크 열기</b> 받은 링크는 휴대폰 기본 브라우저로 열어 주세요. 카카오톡 안에서 열렸다면 「다른 브라우저로 열기」를 누르세요.</li>
+  <li><b>학년 고르기</b> 처음이라면 「예시 학생으로 둘러보기」로 다 쓴 모습을 먼저 볼 수 있습니다.</li>
+  <li><b>한 장씩 쓰기</b> 막히면 「예시 학생 보기」를 켜서 칸마다 예시를 보세요. 파란 칸은 앞 장에서 쓴 내용으로 자동으로 채워집니다.</li>
+  <li><b>AI로 점검하고 세특 예시 받기</b> 「복사하고 ChatGPT 열기」를 누르면, 우리 아이 내용으로 만든 좋은 세특과 아쉬운 세특 예시가 옵니다.</li>
+  <li><b>받은 예시 직접 판단하기</b> 받은 예시를 붙여 넣고 일곱 가지 질문에 예, 아니오로 답하며 아이와 함께 가려 보세요.</li>
+  <li><b>한 장 요약으로 마무리</b> 인쇄하거나 카카오톡으로 보낼 수 있습니다. 다른 기기로 옮길 때는 「파일로 저장」을 누르세요.</li>
+ </ol>
+
+ <button class="sub" id="share" type="button" style="margin-top:26px">이 영상 링크 공유하기</button>
+ <p class="note">영상 속 안내 음성은 AI로 만든 목소리입니다. 영상 속 학생 기록은 설명을 위해 만든 예시입니다.</p>
+ <footer><img src="../v/logo_mark.png" alt="">주식회사 올인원에듀 · 문의 070-7666-9507</footer>
+</div>
+<div id="toast"></div>
+<script>
+(function(){
+ var u='https://worksheet.allinoneedu.net/guide/';
+ function toast(t){var e=document.getElementById('toast');e.textContent=t;e.className='on';setTimeout(function(){e.className='';},1800);}
+ document.getElementById('share').onclick=function(){
+  var d={title:'올인원 생기부 워크시트 사용법',text:'올인원 생기부 워크시트 사용법 (영상 2분)',url:u};
+  if(navigator.share){navigator.share(d).catch(function(){});return;}
+  try{navigator.clipboard.writeText(u).then(function(){toast('링크를 복사했습니다');},function(){prompt('링크를 복사하세요',u);});}catch(e){prompt('링크를 복사하세요',u);}
+ };
+})();
+</script>
+</body></html>
